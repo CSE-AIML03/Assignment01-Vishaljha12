@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+
+nav {
+  border-radius: 5px;
+  background-color: black;
+  color: white;
+  height: 5vw;
+  text-align: center;
+  display: grid;
+  align-items: center;
+  grid-template-areas: "left lilleft center lilright right ";
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+
+.heading1 {
+  grid-area: left;
+  text-align: center;}
+.heading4 {
+  grid-area: lilleft;
+  text-align: center;
+}
+.heading3 {
+  grid-area: center;
+  text-align: center;
+}
+.heading5 {
+  grid-area: lilright;
+  text-align: center;
+}
+.heading2 {
+  grid-area: right;
+  text-align: center;
+}
+
+.heading1:hover {
+  background-color: gray;            
+}
+.heading2:hover {
+  background-color: gray;
+}
+.heading3:hover {
+  background-color: gray;
+}
+.heading4:hover {
+  background-color: gray;
+}
+.heading5:hover {
+  background-color: gray;
+}
+
+
+@media screen and (max-width: 768px) {
+  nav {
+    height: auto;
+    padding: 10px 0;
+    grid-template-areas:
+      "left"
+      "lilleft"
+      "center"
+      "lilright"
+      "right";
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+}
+
+</style>
+</head>
+<body>
+
+    <H1 class="main_heading"><B><U>THIS IS DONE BY USING GRID.</U></B></H1>  
+    <nav>
+        <h1 class="heading1">VK-ENTERPRISES</h1>
+        <h3 class="heading2">FASHION</h3>
+        <h3 class="heading3">TOP DEALS</h3>
+        <h3 class="heading4">HOME</h3>
+        <h3 class="heading5">OFFICIAL</h3>
+    </nav> 
+</body>
+</html>
